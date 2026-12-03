@@ -1,0 +1,363 @@
+
+/* CONTACT HERO */
+
+.contact-hero {
+    min-height: 350px;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(90deg, rgba(10, 30, 22, .92), rgba(10, 30, 22, .6)),
+        url("https://www.dbelectricals.in/images/about-us/sop_3.jpg")
+        center/cover no-repeat;
+
+    color: #fff;
+}
+
+.contact-hero-content {
+    max-width: 750px;
+}
+
+.contact-tag {
+    color: #ff7777;
+    font-size: .9rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-hero h1 {
+    font-size: 3rem;
+    margin: 15px 0;
+}
+
+.contact-hero p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+}
+
+
+/* CONTACT SECTION */
+
+.contact-section {
+    background: #f7f8f7;
+}
+
+.contact-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.section-tag {
+    color: var(--green);
+    font-size: .85rem;
+    font-weight: 700;
+    letter-spacing: 2px;
+}
+
+.contact-heading h2 {
+    font-size: 2.3rem;
+    margin: 15px 0;
+}
+
+.contact-heading p {
+    color: #666;
+    line-height: 1.8;
+}
+
+.contact-layout {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 45px;
+    align-items: start;
+}
+
+
+/* CONTACT DETAILS */
+
+.contact-details {
+    display: flex;
+    flex-direction: column;
+    gap: 22px;
+}
+
+.contact-card {
+    display: flex;
+    gap: 20px;
+    background: #fff;
+    padding: 25px;
+    border-radius: 10px;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+}
+
+.contact-icon {
+    flex-shrink: 0;
+    width: 55px;
+    height: 55px;
+    background: rgba(22, 131, 74, .1);
+    color: var(--green);
+    border-radius: 10px;
+
+    display: flex;
+    justify-content: center;
+    align-items: center;
+
+    font-size: 1.4rem;
+}
+
+.contact-card h3 {
+    font-size: 1.2rem;
+    margin-bottom: 10px;
+}
+
+.contact-card p {
+    color: #666;
+    line-height: 1.8;
+    margin-bottom: 10px;
+}
+
+.contact-card a {
+    color: var(--green);
+    font-weight: 600;
+}
+
+.contact-card a:hover {
+    color: var(--red);
+}
+
+.contact-note {
+    display: flex;
+    gap: 18px;
+    padding: 25px;
+    background: #202820;
+    color: #fff;
+    border-radius: 10px;
+}
+
+.contact-note > i {
+    font-size: 1.8rem;
+    color: #ef6868;
+}
+
+.contact-note h3 {
+    margin-bottom: 8px;
+}
+
+.contact-note p {
+    color: #ccc;
+    line-height: 1.7;
+}
+
+
+/* CONTACT FORM */
+
+.contact-form-container {
+    background: #fff;
+    padding: 35px;
+    border-radius: 12px;
+    box-shadow: 0 5px 25px rgba(0, 0, 0, .07);
+}
+
+.contact-form-container h2 {
+    font-size: 1.8rem;
+    margin-bottom: 10px;
+}
+
+.form-description {
+    color: #777;
+    margin-bottom: 25px;
+}
+
+.form-group {
+    margin-bottom: 20px;
+}
+
+.form-group label {
+    display: block;
+    font-weight: 600;
+    margin-bottom: 9px;
+}
+
+.form-group input,
+.form-group select,
+.form-group textarea {
+    width: 100%;
+    padding: 14px 15px;
+    border: 1px solid #ddd;
+    border-radius: 6px;
+    background: #fafafa;
+
+    font-family: inherit;
+    font-size: 1rem;
+
+    outline: none;
+    transition: .3s;
+}
+
+.form-group input:focus,
+.form-group select:focus,
+.form-group textarea:focus {
+    border-color: var(--green);
+    background: #fff;
+    box-shadow: 0 0 0 3px rgba(22, 131, 74, .1);
+}
+
+.form-group textarea {
+    resize: vertical;
+}
+
+.contact-submit-btn {
+    width: 100%;
+    padding: 15px;
+    border: none;
+    border-radius: 6px;
+
+    background: var(--red);
+    color: #fff;
+
+    font-family: inherit;
+    font-size: 1rem;
+    font-weight: 700;
+
+    cursor: pointer;
+    transition: .3s;
+}
+
+.contact-submit-btn:hover {
+    background: var(--green);
+}
+
+.form-status {
+    margin-top: 15px;
+    font-size: .9rem;
+    line-height: 1.6;
+}
+
+.form-status.success {
+    color: var(--green);
+}
+
+
+/* MAP SECTION */
+
+.map-section {
+    padding: 75px 7%;
+    background: #fff;
+}
+
+.map-heading {
+    text-align: center;
+    margin-bottom: 35px;
+}
+
+.map-heading h2 {
+    font-size: 2.2rem;
+    margin: 12px 0;
+}
+
+.map-heading p {
+    color: #666;
+}
+
+.map-container {
+    overflow: hidden;
+    border-radius: 12px;
+    box-shadow: 0 8px 25px rgba(0, 0, 0, .1);
+}
+
+
+/* CTA SECTION */
+
+.contact-cta {
+    text-align: center;
+    padding: 75px 7%;
+    background: #202820;
+    color: #fff;
+}
+
+.contact-cta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.contact-cta p {
+    color: #ccc;
+    margin-bottom: 28px;
+    line-height: 1.8;
+}
+
+.contact-cta-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 10px;
+    padding: 14px 28px;
+    background: var(--red);
+    color: #fff;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.contact-cta-btn:hover {
+    background: var(--green);
+}
+
+
+/* RESPONSIVE */
+
+@media (max-width: 900px) {
+
+    .contact-layout {
+        grid-template-columns: 1fr;
+    }
+
+}
+
+@media (max-width: 600px) {
+
+    .contact-hero {
+        min-height: 280px;
+        padding: 60px 5%;
+    }
+
+    .contact-hero h1 {
+        font-size: 2.2rem;
+    }
+
+    .contact-section {
+        padding: 65px 5%;
+    }
+
+    .contact-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .contact-form-container {
+        padding: 25px 18px;
+    }
+
+    .contact-card {
+        padding: 20px 15px;
+        gap: 14px;
+    }
+
+    .contact-icon {
+        width: 45px;
+        height: 45px;
+        font-size: 1.1rem;
+    }
+
+    .map-section {
+        padding: 60px 5%;
+    }
+
+    .map-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .contact-cta h2 {
+        font-size: 1.7rem;
+    }
+
+}

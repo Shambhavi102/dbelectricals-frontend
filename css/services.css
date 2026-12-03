@@ -1,0 +1,284 @@
+
+/* SERVICES PAGE */
+
+.services-hero {
+    min-height: 450px;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+    background: linear-gradient(120deg, #171717, #35443c);
+    color: white;
+}
+
+.services-hero-content {
+    max-width: 750px;
+}
+
+.section-tag {
+    display: inline-block;
+    color: var(--green);
+    font-size: 1rem;
+    font-weight: 800;
+    letter-spacing: 2px;
+    margin-bottom: 18px;
+}
+
+.services-hero .section-tag {
+    color: #83dca5;
+}
+
+.services-hero h1 {
+    font-size: 3.4rem;
+    line-height: 1.15;
+    margin-bottom: 22px;
+}
+
+.services-hero p {
+    font-size: 1.2rem;
+    color: #eeeeee;
+    margin-bottom: 30px;
+    max-width: 650px;
+}
+
+.service-btn {
+    display: inline-block;
+    padding: 15px 30px;
+    background: var(--red);
+    color: white;
+    border-radius: 5px;
+    font-size: 1rem;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.service-btn:hover {
+    background: var(--green);
+    transform: translateY(-3px);
+}
+
+/* INTRODUCTION */
+
+.services-intro {
+    background: white;
+    text-align: center;
+}
+
+.services-intro-inner {
+    max-width: 950px;
+    margin: auto;
+}
+
+.services-intro h2,
+.section-heading h2,
+.process-content h2 {
+    font-size: 2.4rem;
+    margin-bottom: 22px;
+}
+
+.services-intro p {
+    color: var(--text);
+    font-size: 1.1rem;
+    line-height: 1.9;
+}
+
+/* SERVICE CARDS */
+
+.service-list-section {
+    background: var(--light);
+}
+
+.section-heading {
+    text-align: center;
+    margin-bottom: 55px;
+}
+
+.section-heading p {
+    color: var(--text);
+    font-size: 1.1rem;
+}
+
+.service-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 28px;
+}
+
+.service-card {
+    background: white;
+    padding: 35px 30px;
+    border-radius: 10px;
+    border-bottom: 4px solid var(--green);
+    box-shadow: 0 8px 25px rgba(0,0,0,.06);
+    transition: .3s;
+}
+
+.service-card:hover {
+    transform: translateY(-7px);
+    box-shadow: 0 15px 30px rgba(0,0,0,.12);
+}
+
+.service-icon {
+    width: 58px;
+    height: 58px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background: #e4f2e9;
+    color: var(--green);
+    font-size: 1.2rem;
+    font-weight: 800;
+    border-radius: 8px;
+    margin-bottom: 24px;
+}
+
+.service-card h3 {
+    font-size: 1.35rem;
+    line-height: 1.4;
+    margin-bottom: 15px;
+}
+
+.service-card p {
+    color: var(--text);
+    font-size: 1rem;
+    line-height: 1.8;
+    margin-bottom: 18px;
+}
+
+.service-card ul {
+    list-style: none;
+}
+
+.service-card li {
+    position: relative;
+    padding: 9px 0 9px 23px;
+    font-size: .95rem;
+    color: #555;
+    border-top: 1px solid #eeeeee;
+}
+
+.service-card li::before {
+    content: "✓";
+    position: absolute;
+    left: 0;
+    color: var(--green);
+    font-weight: 800;
+}
+
+/* PROCESS SECTION */
+
+.service-process {
+    background: white;
+}
+
+.process-content {
+    max-width: 850px;
+    margin-bottom: 45px;
+}
+
+.process-content > p {
+    color: var(--text);
+    font-size: 1.05rem;
+    line-height: 1.8;
+}
+
+.process-steps {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 20px;
+}
+
+.process-step {
+    padding: 28px 22px;
+    background: var(--light);
+    border-top: 4px solid var(--red);
+    border-radius: 5px;
+}
+
+.process-step span {
+    display: block;
+    color: var(--green);
+    font-size: 1.8rem;
+    font-weight: 800;
+    margin-bottom: 18px;
+}
+
+.process-step h3 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.process-step p {
+    font-size: .95rem;
+    line-height: 1.7;
+    color: var(--text);
+}
+
+/* CTA */
+
+.services-cta {
+    padding: 75px 7%;
+    background: #202020;
+    color: white;
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    gap: 35px;
+}
+
+.services-cta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.services-cta p {
+    color: #ddd;
+    font-size: 1.05rem;
+}
+
+/* RESPONSIVE */
+
+@media (max-width: 1000px) {
+    .service-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .process-steps {
+        grid-template-columns: repeat(2, 1fr);
+    }
+}
+
+@media (max-width: 768px) {
+    .services-hero {
+        min-height: 380px;
+        padding: 65px 5%;
+    }
+
+    .services-hero h1 {
+        font-size: 2.5rem;
+    }
+
+    .services-hero p {
+        font-size: 1.05rem;
+    }
+
+    .services-intro h2,
+    .section-heading h2,
+    .process-content h2 {
+        font-size: 1.9rem;
+    }
+
+    .service-grid,
+    .process-steps {
+        grid-template-columns: 1fr;
+    }
+
+    .services-cta {
+        padding: 60px 5%;
+        flex-direction: column;
+        align-items: flex-start;
+    }
+
+    .services-cta h2 {
+        font-size: 1.8rem;
+    }
+}

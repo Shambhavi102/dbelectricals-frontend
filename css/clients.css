@@ -1,0 +1,276 @@
+
+/* HERO SECTION */
+
+.clients-hero {
+    min-height: 420px;
+    padding: 80px 7%;
+    display: flex;
+    align-items: center;
+
+    background:
+        linear-gradient(90deg, rgba(10, 30, 22, .92), rgba(10, 30, 22, .55)),
+        url("https://www.dbelectricals.in/images/about-us/sop_2.jpg")
+        center/cover no-repeat;
+
+    color: #fff;
+}
+
+.clients-hero-content {
+    max-width: 720px;
+}
+
+.clients-tag {
+    color: #f06b6b;
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: .9rem;
+}
+
+.clients-hero h1 {
+    font-size: 3.2rem;
+    margin: 18px 0;
+}
+
+.clients-hero p {
+    font-size: 1.1rem;
+    line-height: 1.8;
+    margin-bottom: 28px;
+    max-width: 620px;
+}
+
+.clients-btn {
+    display: inline-flex;
+    align-items: center;
+    gap: 12px;
+    padding: 14px 28px;
+    background: var(--red);
+    color: #fff;
+    border-radius: 5px;
+    font-weight: 700;
+    transition: .3s;
+}
+
+.clients-btn:hover {
+    background: var(--green);
+    transform: translateY(-3px);
+}
+
+
+/* INTRODUCTION */
+
+.clients-intro {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    align-items: center;
+    gap: 55px;
+    background: #fff;
+}
+
+.clients-intro-text h2 {
+    font-size: 2.3rem;
+    margin: 12px 0 20px;
+    line-height: 1.3;
+}
+
+.clients-intro-text p {
+    color: #666;
+    margin-bottom: 15px;
+    line-height: 1.8;
+}
+
+.clients-intro-image img {
+    width: 100%;
+    height: 380px;
+    object-fit: cover;
+    border-radius: 12px;
+    box-shadow: 0 10px 30px rgba(0, 0, 0, .12);
+}
+
+
+/* COMMON SECTION HEADING */
+
+.section-heading {
+    text-align: center;
+    max-width: 750px;
+    margin: 0 auto 50px;
+}
+
+.section-tag {
+    color: var(--green);
+    font-weight: 700;
+    letter-spacing: 2px;
+    font-size: .85rem;
+}
+
+.section-heading h2 {
+    font-size: 2.3rem;
+    margin: 15px 0;
+}
+
+.section-heading p {
+    color: #666;
+    line-height: 1.8;
+}
+
+
+/* INDUSTRIES */
+
+.industries-section {
+    background: #f7f8f7;
+}
+
+.industries-grid {
+    display: grid;
+    grid-template-columns: repeat(4, 1fr);
+    gap: 25px;
+}
+
+.industry-card {
+    background: #fff;
+    padding: 32px 25px;
+    border-radius: 10px;
+    border-bottom: 3px solid transparent;
+    box-shadow: 0 5px 20px rgba(0, 0, 0, .05);
+    transition: .3s;
+}
+
+.industry-card:hover {
+    transform: translateY(-8px);
+    border-bottom-color: var(--red);
+    box-shadow: 0 12px 28px rgba(0, 0, 0, .1);
+}
+
+.industry-icon {
+    width: 60px;
+    height: 60px;
+    background: rgba(22, 131, 74, .1);
+    color: var(--green);
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    border-radius: 10px;
+    font-size: 1.6rem;
+    margin-bottom: 22px;
+}
+
+.industry-card h3 {
+    font-size: 1.15rem;
+    margin-bottom: 12px;
+    line-height: 1.4;
+}
+
+.industry-card p {
+    color: #666;
+    font-size: .95rem;
+    line-height: 1.7;
+}
+
+
+/* STRENGTHS */
+
+.clients-strength {
+    background: #fff;
+}
+
+.strength-grid {
+    display: grid;
+    grid-template-columns: repeat(3, 1fr);
+    gap: 30px;
+}
+
+.strength-item {
+    text-align: center;
+    padding: 30px;
+}
+
+.strength-item i {
+    font-size: 2.5rem;
+    color: var(--green);
+    margin-bottom: 20px;
+}
+
+.strength-item h3 {
+    font-size: 1.25rem;
+    margin-bottom: 12px;
+}
+
+.strength-item p {
+    color: #666;
+    line-height: 1.7;
+}
+
+
+/* CTA */
+
+.clients-cta {
+    text-align: center;
+    padding: 80px 7%;
+    background: #202820;
+    color: #fff;
+}
+
+.clients-cta h2 {
+    font-size: 2.2rem;
+    margin-bottom: 15px;
+}
+
+.clients-cta p {
+    color: #ddd;
+    margin-bottom: 28px;
+    line-height: 1.7;
+}
+
+
+/* RESPONSIVE DESIGN */
+
+@media (max-width: 1000px) {
+
+    .industries-grid {
+        grid-template-columns: repeat(2, 1fr);
+    }
+
+    .clients-intro {
+        gap: 30px;
+    }
+
+}
+
+@media (max-width: 700px) {
+
+    .clients-hero {
+        min-height: 350px;
+        padding: 65px 5%;
+    }
+
+    .clients-hero h1 {
+        font-size: 2.3rem;
+    }
+
+    .clients-intro {
+        grid-template-columns: 1fr;
+        padding: 65px 5%;
+    }
+
+    .clients-intro-text h2,
+    .section-heading h2 {
+        font-size: 1.8rem;
+    }
+
+    .clients-intro-image img {
+        height: 280px;
+    }
+
+    .industries-grid {
+        grid-template-columns: 1fr;
+    }
+
+    .strength-grid {
+        grid-template-columns: 1fr;
+        gap: 10px;
+    }
+
+    .clients-cta h2 {
+        font-size: 1.7rem;
+    }
+
+}
